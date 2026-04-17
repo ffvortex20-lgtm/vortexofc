@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin</title>
+</head>
+
+<body style="background:#111;color:white;text-align:center">
+
+<h2>Painel Vortex</h2>
+
+<textarea id="json" style="width:90%;height:300px;"></textarea><br><br>
+
+<button onclick="salvar()">Salvar</button>
+
+<script>
+fetch("dados.json")
+.then(res => res.text())
+.then(data => {
+document.getElementById("json").value = data;
+});
+
+function salvar(){
+alert("⚠️ No GitHub você precisa editar manualmente o dados.json e subir novamente.");
+}
+</script>
+
+</body>
+</html>
