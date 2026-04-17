@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Vortex Modz</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+<div class="card" id="app"></div>
+
+<script>
+fetch("dados.json")
+.then(res => res.json())
+.then(d => {
+
+let html = `
+<div class="avatar" style="background:url('${d.foto}') center/cover;"></div>
+
+<h1>${d.nome}</h1>
+<p>${d.descricao}</p>
+
+<div class="social">
+<a href="${d.instagram}">📸</a>
+<a href="${d.youtube}">▶</a>
+<a href="${d.tiktok}">🎵</a>
+<a href="${d.whatsapp}">💬</a>
+</div>
+`;
+
+d.botoes.forEach(btn => {
+html += `
+<a href="${btn.link}" class="btn">
+<strong>${btn.titulo}</strong>
+<span>${btn.desc}</span>
+</a>
+`;
+});
+
+document.getElementById("app").innerHTML = html;
+
+});
+</script>
+
+</body>
+</html>
