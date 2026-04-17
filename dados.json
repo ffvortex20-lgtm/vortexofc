@@ -1,0 +1,28 @@
+{
+  "nome": "VORTEX MODZ",
+  "descricao": "Configs e desempenho extremo",
+  "foto": "https://via.placeholder.com/90",
+
+  "instagram": "#",
+  "youtube": "#",
+  "tiktok": "#",
+  "whatsapp": "#",
+
+  "botoes": [
+    {
+      "titulo": "GET KEY FREE",
+      "desc": "Obtenha chave grátis",
+      "link": "#"
+    },
+    {
+      "titulo": "PAINEL VORTEX",
+      "desc": "Download Free Fire",
+      "link": "#"
+    },
+    {
+      "titulo": "LOJA VIP",
+      "desc": "Serviços premium",
+      "link": "#"
+    }
+  ]
+}
